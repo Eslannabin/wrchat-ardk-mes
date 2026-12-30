@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data
+data/raw/*
+data/processed/*
+data/simulated/*
+
+# Model artifacts
+models/**/*.onnx
+models/**/*.pt
+models/**/*.pth
+models/**/*.h5
+
+# Logs and outputs
+logs/
+outputs/
+checkpoints/
+tmp/
+
+# Frontend
+node_modules/
+dist/
+.next/
+
+# System
+.DS_Store
+Thumbs.db
